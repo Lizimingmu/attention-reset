@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>5-Minute Attention Reset</title>
+  <meta name="description" content="A quiet place to stop scrolling for five minutes. No content, no rewards — just a soft light to rest your attention." />
+  <meta name="theme-color" content="#101216" />
+  <meta property="og:title" content="5-Minute Attention Reset" />
+  <meta property="og:description" content="A quiet place to stop scrolling for five minutes." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="bg" aria-hidden="true">
+    <div class="bg-layer a"></div>
+    <div class="bg-layer b"></div>
+  </div>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <section id="idle" class="layer visible idle-start" role="button" tabindex="0" aria-label="Begin">
+    <p id="idle-line" class="idle-line">Stay here for five minutes.</p>
+  </section>
+
+  <section id="ending" class="layer" aria-label="Session complete">
+    <p id="end-line" class="ending-line">That&rsquo;s enough.</p>
+  </section>
+
+  <div id="controls" class="controls">
+    <span id="remaining" class="remaining" aria-hidden="true"></span>
+    <button id="more" class="more" aria-label="Menu">•••</button>
+    <div id="more-menu" class="more-menu">
+      <button id="btn-end" class="menu-item">End session</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

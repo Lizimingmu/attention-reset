@@ -1,0 +1,15 @@
+{
+  "name": "attention-reset",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A quiet place to stop scrolling for five minutes.",
+  "scripts": {
+    "dev": "vite --configLoader native",
+    "build": "vite build --configLoader native",
+    "preview": "vite preview --configLoader native"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

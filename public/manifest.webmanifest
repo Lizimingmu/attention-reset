@@ -1,0 +1,17 @@
+{
+  "name": "5-Minute Attention Reset",
+  "short_name": "Attention Reset",
+  "description": "A quiet place to stop scrolling for five minutes.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#101216",
+  "theme_color": "#101216",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
